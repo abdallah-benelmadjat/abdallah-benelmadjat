@@ -33,6 +33,23 @@ class Abe:
 - 🌀 Modelling flows and heat transfer with **CFD** (ANSYS, OpenFOAM, STAR-CCM+)
 - 🛠️ Shipping side projects: browser extensions, dev tools, flight-sim mods
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="assets/ornl-bootcamp.jpg" width="180" alt="Abe at Oak Ridge National Laboratory for the Better Plants Energy Bootcamp"/></td>
+    <td align="center"><img src="assets/senator-baldwin.jpg" width="180" alt="Abe meeting U.S. Senator Tammy Baldwin"/></td>
+    <td align="center"><img src="assets/research-lab.jpg" width="180" alt="Abe in the research lab holding 3D-printed horizontal and vertical axis wind turbines in front of the wind tunnel"/></td>
+    <td align="center"><img src="assets/3mt-2026.jpg" width="180" alt="Abe presenting at the UWM 2026 Three Minute Thesis competition"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>⚡ Energy Bootcamp</b><br/>Oak Ridge National Lab</sub></td>
+    <td align="center"><sub><b>🏛️ Meeting U.S. Senator</b><br/>Tammy Baldwin</sub></td>
+    <td align="center"><sub><b>🌀 In my research lab</b><br/>wind tunnel + 3D-printed turbines</sub></td>
+    <td align="center"><sub><b>🏆 Winning PhD 3MT</b><br/>UWM 2026</sub></td>
+  </tr>
+</table>
+</div>
+
 <!-- ─────────────────────────────── STACK ─────────────────────────────── -->
 ## 🧰 Tech Stack
 
