@@ -1,11 +1,9 @@
 <!-- ─────────────────────────────── HEADER ─────────────────────────────── -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abe%20Benelmadjat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Energy%20%C3%97%20Engineering%20%C3%97%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-</p>
-
-<p align="center">
+  <br/>
   <a href="https://abe-ben.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Certified+Energy+Manager+%E2%9A%A1;PhD+Student+%E2%80%94+Mechanical+Engineering+%F0%9F%8E%93;AI+Researcher+%40+CSI%2C+UWM+%F0%9F%A4%96;Making+industry+cleaner+with+data+%F0%9F%8C%B1" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&height=30&lines=Certified+Energy+Manager+%E2%9A%A1;PhD+Student+%E2%80%94+Mechanical+Engineering+%F0%9F%8E%93;AI+Researcher+%40+CSI%2C+UWM+%F0%9F%A4%96;Making+industry+cleaner+with+data+%F0%9F%8C%B1" alt="Typing SVG"/>
   </a>
 </p>
 
