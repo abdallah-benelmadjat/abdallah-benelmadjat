@@ -16,23 +16,6 @@
   <img src="https://img.shields.io/badge/Milwaukee%2C%20WI-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
-<!-- ─────────────────────────────── ABOUT ─────────────────────────────── -->
-## 👋 About Me
-
-```python
-class Abe:
-    roles     = ["Certified Energy Manager", "PhD Student, Mechanical Engineering", "AI Researcher @ CSI, UWM"]
-    program   = "DOE Industrial Training and Assessment Centers (ITAC)"
-    focus     = ["industrial energy efficiency", "applied ML", "CFD & simulation"]
-    based_in  = "Milwaukee, WI"
-    currently = "building AI tools that help manufacturers waste less energy"
-```
-
-- ⚡ Running energy assessments for manufacturers through the **DOE ITAC** program
-- 🤖 Researching applied **AI / ML** for industry at the **Connected Systems Institute**
-- 🌀 Modelling flows and heat transfer with **CFD** (ANSYS, OpenFOAM, STAR-CCM+)
-- 🛠️ Shipping side projects: browser extensions, dev tools, flight-sim mods
-
 <div align="center">
 <table>
   <tr>
@@ -49,6 +32,23 @@ class Abe:
   </tr>
 </table>
 </div>
+
+<!-- ─────────────────────────────── ABOUT ─────────────────────────────── -->
+## 👋 About Me
+
+```python
+class Abe:
+    roles     = ["Certified Energy Manager", "PhD Student, Mechanical Engineering", "AI Researcher @ CSI, UWM"]
+    program   = "DOE Industrial Training and Assessment Centers (ITAC)"
+    focus     = ["industrial energy efficiency", "applied ML", "CFD & simulation"]
+    based_in  = "Milwaukee, WI"
+    currently = "building AI tools that help manufacturers waste less energy"
+```
+
+- ⚡ Running energy assessments for manufacturers through the **DOE ITAC** program
+- 🤖 Researching applied **AI / ML** for industry at the **Connected Systems Institute**
+- 🌀 Modelling flows and heat transfer with **CFD** (ANSYS, OpenFOAM, STAR-CCM+)
+- 🛠️ Shipping side projects: browser extensions, dev tools, flight-sim mods
 
 <!-- ─────────────────────────────── STACK ─────────────────────────────── -->
 ## 🧰 Tech Stack
