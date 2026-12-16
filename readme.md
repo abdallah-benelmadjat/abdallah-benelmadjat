@@ -1,19 +1,4 @@
-<!-- ─────────────────────────────── HEADER ─────────────────────────────── -->
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Abe Benelmadjat — Energy × Engineering × AI"/>
-  <br/>
-  <a href="https://abe-ben.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&height=30&lines=Certified+Energy+Manager+%E2%9A%A1;PhD+Student+%E2%80%94+Mechanical+Engineering+%F0%9F%8E%93;AI+Researcher+%40+CSI%2C+UWM+%F0%9F%A4%96;Making+industry+cleaner+with+data+%F0%9F%8C%B1" alt="Typing SVG"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://abe-ben.dev"><img src="https://img.shields.io/badge/Portfolio-abe--ben.dev-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/abe-ben/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:benelma2@uwm.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Milwaukee%2C%20WI-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</p>
-
+<!-- ─────────────────────────────── PHOTOS ─────────────────────────────── -->
 <div align="center">
 <table>
   <tr>
@@ -30,6 +15,22 @@
   </tr>
 </table>
 </div>
+
+<!-- ─────────────────────────────── HEADER ─────────────────────────────── -->
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Abe Benelmadjat — Energy × Engineering × AI"/>
+  <br/>
+  <a href="https://abe-ben.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&height=30&lines=Certified+Energy+Manager+%E2%9A%A1;PhD+Student+%E2%80%94+Mechanical+Engineering+%F0%9F%8E%93;AI+Researcher+%40+CSI%2C+UWM+%F0%9F%A4%96;Making+industry+cleaner+with+data+%F0%9F%8C%B1" alt="Typing SVG"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://abe-ben.dev"><img src="https://img.shields.io/badge/Portfolio-abe--ben.dev-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/abe-ben/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:benelma2@uwm.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Milwaukee%2C%20WI-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</p>
 
 <!-- ─────────────────────────────── ABOUT ─────────────────────────────── -->
 ## 👋 About Me
