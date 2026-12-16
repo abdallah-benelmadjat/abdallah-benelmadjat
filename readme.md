@@ -1,20 +1,7 @@
 <!-- ─────────────────────────────── PHOTOS ─────────────────────────────── -->
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="assets/ornl-bootcamp.jpg" width="180" alt="Abe at Oak Ridge National Laboratory for the Better Plants Energy Bootcamp"/></td>
-    <td align="center"><img src="assets/senator-baldwin.jpg" width="180" alt="Abe meeting U.S. Senator Tammy Baldwin"/></td>
-    <td align="center"><img src="assets/research-lab.jpg" width="180" alt="Abe in the research lab holding 3D-printed horizontal and vertical axis wind turbines in front of the wind tunnel"/></td>
-    <td align="center"><img src="assets/3mt-2026.jpg" width="180" alt="Abe presenting at the UWM 2026 Three Minute Thesis competition"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>⚡ Energy Bootcamp</b><br/>Oak Ridge National Lab</sub></td>
-    <td align="center"><sub><b>🏛️ Meeting U.S. Senator</b><br/>Tammy Baldwin</sub></td>
-    <td align="center"><sub><b>🌀 In my research lab</b><br/>wind tunnel + 3D-printed turbines</sub></td>
-    <td align="center"><sub><b>🏆 Winning PhD 3MT</b><br/>UWM 2026</sub></td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <img src="assets/photos.webp" width="100%" alt="Four photos: Abe at the Better Plants Energy Bootcamp at Oak Ridge National Lab; meeting U.S. Senator Tammy Baldwin; in his research lab holding 3D-printed wind turbines in front of the wind tunnel; presenting at UWM's 2026 PhD Three Minute Thesis, which he won"/>
+</p>
 
 <!-- ─────────────────────────────── HEADER ─────────────────────────────── -->
 <p align="center">
